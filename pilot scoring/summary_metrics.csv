@@ -1,0 +1,30 @@
+﻿level,name,samples,rubrics,met,not_met,na,review,na_review_share_pct,score_pct,pooled_pct,min_example_pct
+component,Lesson Generation,2,26,18,8,0,0,0.0,69.2,69.2,69.2
+component,Grammar Generation,6,58,41,17,0,0,0.0,70.6,70.7,55.6
+component,Matching Exercises,20,98,97,1,0,0,0.0,99.0,99.0,80.0
+component,Gap-Fill Exercises,20,200,184,15,0,1,0.5,92.4,92.5,70.0
+component,Logical Completion,20,197,193,4,0,0,0.0,98.0,98.0,90.0
+component,Avatar Feedback,5,39,33,6,0,0,0.0,84.1,84.6,62.5
+overall,Overall (macro-average of six components),73,618,566,51,0,1,0.2,85.6,91.7,55.6
+component_by_lesson,Lesson Generation / L1_garden,1,13,9,4,0,0,0.0,69.2,69.2,69.2
+component_by_lesson,Grammar Generation / L1_garden,3,29,19,10,0,0,0.0,65.2,65.5,55.6
+component_by_lesson,Matching Exercises / L1_garden,10,48,48,0,0,0,0.0,100.0,100.0,100.0
+component_by_lesson,Gap-Fill Exercises / L1_garden,10,100,90,9,0,1,1.0,90.9,90.9,80.0
+component_by_lesson,Logical Completion / L1_garden,10,98,98,0,0,0,0.0,100.0,100.0,100.0
+component_by_lesson,Lesson Generation / L2_routine,1,13,9,4,0,0,0.0,69.2,69.2,69.2
+component_by_lesson,Grammar Generation / L2_routine,3,29,22,7,0,0,0.0,75.9,75.9,70.0
+component_by_lesson,Matching Exercises / L2_routine,10,50,49,1,0,0,0.0,98.0,98.0,80.0
+component_by_lesson,Gap-Fill Exercises / L2_routine,10,100,94,6,0,0,0.0,94.0,94.0,70.0
+component_by_lesson,Logical Completion / L2_routine,10,99,95,4,0,0,0.0,96.0,96.0,90.0
+dimension,Answer Correctness,46,88,85,3,0,0,0.0,96.6,96.6,
+dimension,Completeness,5,8,8,0,0,0,0.0,100.0,100.0,
+dimension,Evidence Grounding,27,33,30,3,0,0,0.0,90.9,90.9,
+dimension,Exercise Quality,47,92,82,10,0,0,0.0,89.1,89.1,
+dimension,Explanation Quality,29,34,30,4,0,0,0.0,88.2,88.2,
+dimension,Linguistic Accuracy,73,190,170,19,0,1,0.5,89.9,89.9,
+dimension,Pedagogical Value,12,14,9,5,0,0,0.0,64.3,64.3,
+dimension,Source Fidelity,67,107,104,3,0,0,0.0,97.2,97.2,
+dimension,Translation Accuracy,30,52,48,4,0,0,0.0,92.3,92.3,
+rubric_origin,common fixed criteria,,240,228,11,0,1,0.4,95.4,95.4,
+rubric_origin,individual criteria,,378,338,40,0,0,0.0,89.4,89.4,
+count,Rubrics generated (before validation),73,485,,,,,,,,

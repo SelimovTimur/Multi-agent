@@ -1,0 +1,23 @@
+﻿metric,scope,numerator,denominator,value,unit,in_table_2,note
+Vocabulary Grounding,vs refined lesson text,20,20,100.0,%,True,"phrase and usage_example are verbatim in the lesson text, phrase occurs in usage_example"
+Vocabulary Grounding,vs original source text,19,20,95.0,%,False,phrase is verbatim in the text given to the pipeline
+Structural Correctness,matching,20,20,100.0,%,False,
+Structural Correctness,gap_fill,20,20,100.0,%,False,
+Structural Correctness,logical_completion,20,20,100.0,%,False,
+Structural Correctness,all 60 exercise items,60,60,100.0,%,True,"3 distinct options, one valid key, Russian explanation, exactly one gap / open continuation, unique items, pairs equal to key expressions"
+Source Fidelity,gap-fill: exact source sentence reconstruction,15,20,75.0,%,True,stem with the key inserted equals a full source sentence
+Source Fidelity,gap-fill: sentence or verbatim fragment,15,20,75.0,%,False,
+Source Fidelity,gap-fill L1_garden,9,10,90.0,%,False,
+Source Fidelity,gap-fill L2_routine (before),6,10,60.0,%,False,
+Source Fidelity,gap-fill L2_routine (after),10,10,100.0,%,False,
+Source Fidelity,gap-fill L2_routine (after): sentence or verbatim fragment,10,10,100.0,%,False,
+Source Fidelity,logical completion: exact source sentence reconstruction,8,20,40.0,%,False,informational: paraphrase is allowed in this task
+Source Fidelity,grammar examples: sentence or verbatim fragment,9,12,75.0,%,True,example target_text occurs verbatim in the lesson text
+Source Fidelity,grammar examples: full source sentence,7,12,58.3,%,False,
+Source Fidelity,grammar examples L2_routine (before),6,6,100.0,%,False,
+Source Fidelity,grammar examples L2_routine (after),6,6,100.0,%,False,
+Feedback Grounding,quotations found verbatim in student turns,10,10,100.0,%,True,quoted fragments that open each observation
+Student Response Coverage,student turns with at least one quoted fragment,8,10,80.0,%,False,
+WER,"controlled recording, normalized",0,69,0.0,%,True,"S=0, D=0, I=0, N=69; one synthesized recording (45.55 s)"
+CER,"controlled recording, normalized (spaces counted)",0,458,0.0,%,True,"S=0, D=0, I=0, N=458; one synthesized recording (45.55 s)"
+WER,"controlled recording, raw (case and punctuation kept)",3,69,4.35,%,False,"S=3, D=0, I=0, N=69; one synthesized recording (45.55 s)"
