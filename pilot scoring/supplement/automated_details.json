@@ -1,0 +1,127 @@
+[
+ {
+  "check": "vocabulary vs original source",
+  "item": "L2_routine/kw_04",
+  "text": "Мин анда дусымны очратам"
+ },
+ {
+  "check": "sentence reconstruction: gap L1",
+  "item": "q_8",
+  "text": "Көз көне без бакчада  уңыш җыябыз."
+ },
+ {
+  "check": "sentence reconstruction: gap L2",
+  "item": "q_01",
+  "text": "Мин шәһәрда яшим."
+ },
+ {
+  "check": "sentence reconstruction: gap L2",
+  "item": "q_03",
+  "text": "Мин мәктәпкә автобус белән барам."
+ },
+ {
+  "check": "sentence reconstruction: gap L2",
+  "item": "q_06",
+  "text": "Мин дәрестә укытучыны тыңлыйм."
+ },
+ {
+  "check": "sentence reconstruction: gap L2",
+  "item": "q_07",
+  "text": "Мин тәнәфестә дусларым белән сөйләшәм."
+ },
+ {
+  "check": "sentence reconstruction: logical L1",
+  "item": "q_4",
+  "text": "Яңгыр яуган көннәрдә үсемлекләргә су сибәргә кирәк түгел."
+ },
+ {
+  "check": "sentence reconstruction: logical L1",
+  "item": "q_5",
+  "text": "Алмагачның күләгәсендә без китап укыйбыз һәм ял итәбез."
+ },
+ {
+  "check": "sentence reconstruction: logical L1",
+  "item": "q_7",
+  "text": "Бакчада чәчәкләрне өзәргә ярамый."
+ },
+ {
+  "check": "sentence reconstruction: logical L1",
+  "item": "q_8",
+  "text": "Көз көне яшелчәләрне мәктәп ашханәсенә алып барабыз."
+ },
+ {
+  "check": "sentence reconstruction: logical L2",
+  "item": "q_02",
+  "text": "Автобус тукталышы минем өй янында урнашкан."
+ },
+ {
+  "check": "sentence reconstruction: logical L2",
+  "item": "q_03",
+  "text": "Мин анда дусымны очратам, без бергә мәктәпкә керәбез.  [verbatim fragment]"
+ },
+ {
+  "check": "sentence reconstruction: logical L2",
+  "item": "q_05",
+  "text": "Дәрестә укытучыны тыңлыйм, аннары язам һәм укыйм."
+ },
+ {
+  "check": "sentence reconstruction: logical L2",
+  "item": "q_06",
+  "text": "Тәнәфестә мин дусларым белән сөйләшәм."
+ },
+ {
+  "check": "sentence reconstruction: logical L2",
+  "item": "q_07",
+  "text": "Дәресләрдән соң мин өйгә кайтам, аннары дәрес әзерлим."
+ },
+ {
+  "check": "sentence reconstruction: logical L2",
+  "item": "q_08",
+  "text": "Кич белән мин үземнең әниемә булышам."
+ },
+ {
+  "check": "sentence reconstruction: logical L2",
+  "item": "q_09",
+  "text": "Өйдә мин дәрес әзерлим, шулай ук китап укыйм."
+ },
+ {
+  "check": "sentence reconstruction: logical L2",
+  "item": "q_10",
+  "text": "Минем мәктәбем шәһәрдә урнашкан, ул минем өйдән ерак."
+ },
+ {
+  "check": "grammar example fidelity: L1",
+  "item": "Төшем килеше (Винительный падеж)",
+  "text": "Укытучы безгә бакчада үсемлекләрне сакларга өйрәтә."
+ },
+ {
+  "check": "grammar example fidelity: L1",
+  "item": "Юнәлеш килеше (Направительный падеж)",
+  "text": "Без яшелчәләрне мәктәп ашханәсенә алып барабыз."
+ },
+ {
+  "check": "grammar example fidelity: L1",
+  "item": "Юнәлеш килеше (Направительный падеж)",
+  "text": "Без укытучыбыз белән мәктәп ашханәсенә барабыз."
+ },
+ {
+  "check": "grammar example fidelity: L2 before",
+  "item": "Местно-временной падеж (Урын-вакыт килеше)",
+  "text": "Өйдә дәрес әзерлим.  [verbatim fragment]"
+ },
+ {
+  "check": "grammar example fidelity: L2 before",
+  "item": "Винительный падеж (Төшем килеше)",
+  "text": "Дәрестә укытучыны тыңлыйм.  [verbatim fragment]"
+ },
+ {
+  "check": "student turn without observation",
+  "item": "AVT_005",
+  "text": "Әзерләнәм Мәктәпкә автобус белән барам. Автобус тукталышы янында"
+ },
+ {
+  "check": "student turn without observation",
+  "item": "AVT_005",
+  "text": "Иртәнге аштан соң мәктәпкә әзерләнәм."
+ }
+]

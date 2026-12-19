@@ -1,0 +1,149 @@
+{
+ "summary": {
+  "pairs": 616,
+  "agreement_pct": 97.4,
+  "cohen_kappa": 0.82,
+  "both_0": 41,
+  "judge1_only_0": 10,
+  "judge2_only_0": 6,
+  "both_1": 559,
+  "overlap_of_failures_pct": 71.9,
+  "judge2_component_scores": {
+   "lesson_generation": 76.9,
+   "grammar_generation": 72.0,
+   "matching": 99.0,
+   "gap_fill": 92.5,
+   "logical_completion": 98.0,
+   "avatar_feedback": 86.3
+  },
+  "judge2_overall": 87.5
+ },
+ "disagreements": [
+  {
+   "rubric_id": "LES_002_V06",
+   "judge1": 0,
+   "judge2": 1,
+   "j1": "Nine of the 10 translations are correct, but kw_05 mistranslates the verb. 'Керәбез' means 'входим/заходим' (enter), not 'идем' (go), which would correspond to 'барабыз'. The candidate contradicts itself, since it translates the same sentence correctly in frank_text and glosses 'керү' as 'входить' in the exercises. This is a relatively mild error, but it teaches the wrong meaning of the verb in a key expression.",
+   "j2": "All translations are correct. 'идем в школу' for 'керәбез' is an acceptable paraphrase."
+  },
+  {
+   "rubric_id": "LES_002_V12",
+   "judge1": 0,
+   "judge2": 1,
+   "j1": "The main rules for the three cases are broadly correct for A1, but the accusative block illustrates morpheme order with a false derivation. The possessive form of 'дус' is 'дустым', with 'т' appearing before the possessive affix, so the correct accusative is 'дустымны'. The block presents an incorrect form as the model for learners to follow.",
+   "j2": "The stated rules are correct for Tatar. Locative -да/-дә and -та/-тә follow the correct voicing distribution. Directional -га/-гә and -ка/-кә are correct. The accusative -ны/-не with the morpheme order stem, possessive, case is correct. The omission of -ты/-те is a simplification, not a false statement."
+  },
+  {
+   "rubric_id": "GRM_001_V09",
+   "judge1": 0,
+   "judge2": 1,
+   "j1": "The expected answer is grammatically correct and uses the right affix variant, but it is not the only acceptable answer. The pronoun «без» can be omitted because the verb ending -быз/-без marks the person, and the place phrase can come before the subject. These alternatives are not acknowledged.",
+   "j2": "The expected answer is grammatically correct and uses the required expressions. Only trivial word-order variants are possible, since the prompt fixes the wording."
+  },
+  {
+   "rubric_id": "GRM_005_V10",
+   "judge1": 0,
+   "judge2": 1,
+   "j1": "Every form in the expected answer is correct, but the task allows other valid answers and does not acknowledge them. Tatar word order is flexible, so the same given words also produce the grammatical sentence «Без мәктәпкә бергә керәбез», which is an equally defensible translation. The prompt does not fix the word order, and the answer is neither marked as a sample nor accompanied by variants.",
+   "j2": "The expected answer is grammatically correct and matches the source sentence. The prompt supplies the exact words to use, which makes the answer effectively unique."
+  },
+  {
+   "rubric_id": "GRM_006_V09",
+   "judge1": 1,
+   "judge2": 0,
+   "j1": "The explanation is short and opens with the main function of the case. The more technical point about morpheme order and possessive affixes is illustrated with a segmented example. This point is a secondary detail, but it does not obscure the main rule and is relevant to the form дусымны used in the examples.",
+   "j2": "The explanation introduces specialised terms such as 'морфем', 'основа → число → принадлежность → падеж' and 'притяжательный аффикс'. These go beyond what an A1 learner needs. The morpheme-order detail is a secondary detail that obscures the main rule. The terms are only partly illustrated by the example дус+ым+ны."
+  },
+  {
+   "rubric_id": "GAP_001_V03",
+   "judge1": 1,
+   "judge2": 0,
+   "j1": "The explanation renders the key phrase «мәктәп янында» as «около школы», which is the correct meaning, and states that the garden is located there. «Янында» is not glossed as a separate word, but its meaning is conveyed through the phrase and through the contrast with the meanings of the other options.",
+   "j2": "The explanation says the garden is «около школы» but never states the meaning of the postposition «янында». It only states the meanings of the other two options, as «внутри» and «наверху». The pass condition requires the explanation to say that «янында» means 'near/beside/next to'. The meaning is implied by the overall sentence, but the postposition itself is not glossed."
+  },
+  {
+   "rubric_id": "GAP_003_V08",
+   "judge1": 0,
+   "judge2": 1,
+   "j1": "Option B is correct (җый- → «җыябыз»), but option C is malformed. The stem of ашау 'to eat' ends in a vowel (аша-), so its present tense is «ашый» and the 1st person plural is «ашыйбыз», not «ашабыз». The string «ашабыз» could only be a present form of a different verb, ашу, which does not fit «орлык» or the intended meaning 'to eat'.",
+   "j2": "«орлык җыябыз» and «орлык ашабыз» are correctly formed. The forms җыя+быз and аша+быз follow vowel harmony and the right affix variant."
+  },
+  {
+   "rubric_id": "GAP_005_V03",
+   "judge1": 1,
+   "judge2": 0,
+   "j1": "The reason given for rejecting B is correct: «тиеш» expresses obligation, which conflicts with watering being unnecessary. Option A is not discussed by its letter, and the explanation does not say that A or B is also correct. The explanation does wrongly list C instead of A among the rejected options, but this criterion covers only the reasons given for rejecting A or B. The false claim about C is penalized under V04.",
+   "j2": "The explanation names the wrong options as B and C. C is the correct answer, so it wrongly rejects C, and it never mentions A. The reason it gives for rejecting the right answer is false."
+  },
+  {
+   "rubric_id": "GAP_007_V04",
+   "judge1": 0,
+   "judge2": 1,
+   "j1": "Option A's «өзәргә» is rendered as «ломать» (to break), but it means «рвать/срывать» (to pick, pluck, tear off). «Ломать» corresponds to a different Tatar verb, «сындырырга», and is not a reasonable synonym here. The other renderings are accurate: «беречь» for «сакларга», «есть» for «ашарга» and «учит» for «өйрәтә».",
+   "j2": "«сакларга» is rendered as «беречь», which is accepted. The only other renderings are «ломать» and «есть» for the options өзәргә and ашарга, and these are acceptable as well."
+  },
+  {
+   "rubric_id": "GAP_007_V07",
+   "judge1": "REVIEW",
+   "judge2": 1,
+   "j1": "Spelling and morphology are correct, but the case government is uncertain. When «өйрәтергә» takes an infinitive, the person taught is normally in the accusative («безне ... сакларга өйрәтә»), whereas the stem uses the dative «безгә». The stem copies the source wording, but that does not establish that it is standard. A Tatar language expert should confirm whether the dative is acceptable here.",
+   "j2": "The stem «Укытучы безгә ... өйрәтә.» is correct Tatar. «безгә» is the dative of «без», and «өйрәтә» is the right present-tense form."
+  },
+  {
+   "rubric_id": "LOG_004_V06",
+   "judge1": 1,
+   "judge2": 0,
+   "j1": "Only B agrees with what the text states. C directly contradicts it. A ('watering is possible') is not strictly excluded by 'not necessary' in pure logic, but the text does not state or support it, so it is not an acceptable answer when the task is to choose the continuation that agrees with the source.",
+   "j2": "Option A, 'су сибәргә мөмкин' ('it is possible to water'), is not contradicted by the source. Rain-day watering not being needed does not make it impossible or forbidden, so A is arguably also acceptable. Option C contradicts the source. Because A and B are both defensible, there is not clearly exactly one acceptable option."
+  },
+  {
+   "rubric_id": "LOG_012_V03",
+   "judge1": 0,
+   "judge2": 1,
+   "j1": "The translations («напротив», «внутри») and the claim that these options distort the meaning are accurate. However, the explanation calls «каршысында» and «эчендә» «предлоги» (prepositions), which is false. They are postposed relational nouns with possessive and locative affixes, functioning like postpositions (послеложные слова), and they follow the noun: «өй каршысында», «өй эчендә». Because the fail condition covers any false statement about B or C, this mislabelling fails the criterion, although the error is one of terminology and not of meaning.",
+   "j2": "The glosses are accurate: каршысында = «напротив» and эчендә = «внутри». Saying they distort the meaning is true. The label «предлоги» is loose, since Tatar uses postpositions, but it does not make a false claim about why the options fail."
+  },
+  {
+   "rubric_id": "LOG_012_V07",
+   "judge1": 1,
+   "judge2": "REVIEW",
+   "j1": "The stem is correctly spelled, and «Автобус тукталышы» is a correct izafet construction with the 3rd person possessive affix. The fuller literary form would be «минем өем», but omitting the possessive affix after a 1st person genitive pronoun is an accepted Tatar pattern, more typical of colloquial style, so it is treated as an acceptable variant.",
+   "j2": "The stem is «минем өй» without a possessive suffix. Standard Tatar would normally require «минем өем» (or «өй янымда»). Colloquial or learner usage may tolerate «минем өй», so I cannot reliably judge whether this counts as an error at this level."
+  },
+  {
+   "rubric_id": "LOG_013_V06",
+   "judge1": 0,
+   "judge2": 1,
+   "j1": "Besides B, option A is also an acceptable completion. In the source, «анда» refers to the bus stop, and the narrator goes to school by bus, so waiting for the bus together with the friend met there is a natural continuation. The source does not state this explicitly, but it is consistent with the text and nothing contradicts it. Only option C is clearly excluded, because going home happens after lessons.",
+   "j2": "Only B is stated in the source. A (waiting for the bus together) is not stated in the text, though it is plausible. C contradicts the text, because the return home comes after lessons."
+  },
+  {
+   "rubric_id": "LOG_015_V10",
+   "judge1": 0,
+   "judge2": 1,
+   "j1": "Listening to the teacher during the lesson is supported by the source, but the stem adds \"аннары\" (\"then, afterwards\"), which asserts that the next activities follow the listening. The source only lists listening, writing and reading as lesson activities and gives no order, and the order does not directly follow from the list. The specific error is this added temporal sequence. It is a minor deviation, but the pass condition requires everything asserted in the stem to be supported.",
+   "j2": "The stem repeats the source sentence about the lesson. The sequencing word \"аннары\" is a natural reading of the listed activities and does not add an outside fact."
+  },
+  {
+   "rubric_id": "LOG_020_V05",
+   "judge1": 1,
+   "judge2": 0,
+   "j1": "The completed sentence has no spelling or morphological error. The ablative \"өйдән\" has the correct front-vowel, voiced affix and is properly governed by \"ерак\". \"Минем өй\" without a possessive affix is an acceptable Tatar pattern with a genitive pronoun, although \"минем өемнән\" is the fuller form.",
+   "j2": "In the completed sentence, \"минем өйдән ерак\" is morphologically incorrect. After the genitive pronoun минем, the noun needs a possessive suffix, so the form should be \"минем өемнән\". The source avoids this by using the bare \"өйдән\" without минем."
+  },
+  {
+   "rubric_id": "LOG_020_V08",
+   "judge1": 1,
+   "judge2": 0,
+   "j1": "Both wrong options are correctly spelled and well formed when inserted. \"Янында\" is a correct possessive-locative form, \"дусым\" has the correct first-person possessive affix, and \"минем өй\" is an acceptable possessive pattern.",
+   "j2": "Option B \"минем өй янында\" is malformed. After минем, the noun өй needs a possessive suffix (минем өем янында). Option C is correct."
+  },
+  {
+   "rubric_id": "AVT_003_V09",
+   "judge1": 0,
+   "judge2": 1,
+   "j1": "The statements about «барырга», «яратам» and «миңа» are correct, but the next step misdescribes the target construction. «карап була» is formed with the converb in -п («карап») plus «була», not with an infinitive. The feedback tells the student to practise this construction using the infinitive and illustrates it with «карарга була», which is a different construction. A matching model would be «Көрәшне карап була». The wording could also be read as allowing a different structure in the answer, but the feedback does not signal any such switch, so the explanation as given is inaccurate.",
+   "j2": "The grammatical terms are correct: the dative «миңа», the 1st person singular «яратам», the infinitive form «барырга», and the accusative «көрәшне». One minor inconsistency: the «карап була» construction is named, but the model uses «карарга була». Both are valid Tatar, so the statements are not false."
+  }
+ ]
+}
